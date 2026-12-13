@@ -14,7 +14,7 @@ public class Main {
         while (true) {
 
             System.out.println("\n================================");
-            System.out.println("       HEALTHCARE+ PORTAL");
+            System.out.println("       HEALTH CAMP PORTAL");
             System.out.println("================================");
 
             System.out.println("1. User Registration");
@@ -131,7 +131,7 @@ public class Main {
 
                 case 4:
 
-                    System.out.println("\nThank you for using HealthCare+!");
+                    System.out.println("\nThank you for using Health Camp Portal!");
 
                     sc.close();
 
